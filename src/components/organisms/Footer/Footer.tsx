@@ -3,7 +3,6 @@ import {
   FaDiscord,
   FaGithub,
   FaInstagram,
-  FaLinkedin,
   FaLinkedinIn,
   FaMedium,
   FaTelegram,
